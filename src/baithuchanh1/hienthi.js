@@ -28,6 +28,6 @@ todoList.forEach(todo => {
         });
         localStorage.setItem("todo", JSON.stringify(newArray));
         alert("Todo deleted: " + todo.name);
-        window.location.href = "baithuchanh1.html";
+        window.location.reload();
     });
 });

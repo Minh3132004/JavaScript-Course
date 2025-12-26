@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bai thuc hanh 2</title>
+    <style>
+        #todolist {
+            font-family: Arial, Helvetica, sans-serif;
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        #todolist td,
+        #todolist th {
+            border: 1px solid #ddd;
+            padding: 8px;
+        }
+
+        #todolist tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        #todolist tr:hover {
+            background-color: #ddd;
+        }
+
+        #todolist th {
+            padding-top: 12px;
+            padding-bottom: 12px;
+            text-align: left;
+            background-color: #04AA6D;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <H1>Welcome to Bai thuc hanh 2</H1>
+
+    <a href="createblog.html">Create new blogs</a>
+
+    <table id="todolist">
+        <thead>
+            <tr>
+                <th>id</th>
+                <th>title</th>
+                <th>author</th>
+                <th>content</th>
+                <th>action</th>
+            </tr>
+        </thead>
+        <tbody id="bloglist">
+            <!-- Todo items will be dynamically inserted here -->
+        </tbody>
+    </table>
+    <script src="baithuchanh2.js"></script>
+</body>
+</html>
